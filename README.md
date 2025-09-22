@@ -1,4 +1,3 @@
-# Journey-explore
 // full-demo.js
 // ------------------ SERVER (Express backend) ------------------
 import express from "express";
