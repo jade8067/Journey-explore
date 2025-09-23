@@ -1,0 +1,7 @@
+{
+  "name": "Journey Unlock",
+  "description": "An immersive travel exploration game that transforms your trips into adventures. Unlock tasks and achievements by visiting new places, guided by GPS challenges.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
